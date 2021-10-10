@@ -11,6 +11,7 @@ Media Overlay| 媒體覆蓋
 discovery | 發現性
 metadata | 詮釋資料
 evaluate | 評量
+guide | 指引
 Accessibility | 無障礙輔助性
 deprecate | 不再推薦
 legacy | 遺存
