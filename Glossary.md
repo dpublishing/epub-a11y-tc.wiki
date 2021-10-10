@@ -12,6 +12,7 @@ discovery | 發現性
 metadata | 詮釋資料
 evaluate | 評量
 guide | 指引
+applicable | 應用（與comform適用分開
 Accessibility | 無障礙輔助性
 Optimized Publications | 最佳化出版品
 deprecate | 不再推薦
