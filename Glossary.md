@@ -12,6 +12,8 @@ discovery | 發現性
 metadata | 詮釋資料
 evaluate | 評量
 guide | 指引
+Success criteria | 成功標準
+Principle | 原則
 applicable | 應用（與comform適用分開
 Accessibility | 無障礙輔助性
 Optimized Publications | 最佳化出版品
