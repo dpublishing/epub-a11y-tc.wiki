@@ -9,6 +9,7 @@ Welcome to the EPUB-A11y-1.1-TC wiki!
 Accessibility | 無障礙輔助性
 discovery | 發現性
 Applicability | 可應用性
+completeness | 完整性
 Optimized Publications | 最佳化出版品
 page break | 分頁點
 page break marker(s) | 分頁點標記
