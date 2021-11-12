@@ -25,6 +25,7 @@ evaluate | 評量
 override | 覆蓋
 Render | 視覺上稱為「排版」以外稱為「處理」
 guide / guidance | 指引
+guideline | 準則
 specification | 規格
 requirement | 規定
 need | 需求
