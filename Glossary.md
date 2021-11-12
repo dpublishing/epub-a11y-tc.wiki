@@ -12,6 +12,8 @@ Optimized Publications | 最佳化出版品
 page break | 分頁點
 page break marker(s) | 分頁點標記
 page break location | 分頁點位置
+static | 靜態
+dynamic | 動態
 
 ## 共同詞彙
 
