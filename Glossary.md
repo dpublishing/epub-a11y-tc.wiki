@@ -16,6 +16,8 @@ page break marker(s) | 分頁點標記
 page break location | 分頁點位置
 static | 靜態
 dynamic | 動態
+primary narrative | 主要敘述
+secondary content | 次要內容
 
 ## 共同詞彙
 
