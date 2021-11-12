@@ -15,33 +15,33 @@ Optimized Publications | 最佳化出版品
 英文詞彙 | 中文翻譯
 -------- | -------
 evaluate | 評量
+override | 覆蓋
+Render | 視覺上稱為「排版」以外稱為「處理」
 guide / guidance | 指引
-applicable | 應用（與comform適用分開
 specification | 規格
 requirement | 規定
-deprecate | 不再推薦
-legacy | 遺存
-Fallback | 回退
 need | 需求
-feature | 功能
 functionality | 機能
+feature | 功能
 Vocabulary | 用語（集）
 term | 術語
 Property | 特性
 Attribution | 屬性
 value | 值
-conforming | 合規
-superseded | 被取代
-reserved | 保留
 record | 紀錄
 prefix | 字首
 protocol | 協定
+applicable | 應用（與comform適用分開
+deprecate | 不再推薦
+legacy | 遺存
+Fallback | 回退
+conforming | 合規
+superseded | 被取代
+reserved | 保留
 intrinsic | 固有
 shorthand | 縮寫
 author | 作者
-override | 覆蓋
 Alternate | 替代
-Render | 視覺上稱為「排版」以外稱為「處理」
 
 ## EPUB Spec
 
