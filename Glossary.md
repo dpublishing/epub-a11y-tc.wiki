@@ -19,6 +19,14 @@ dynamic | 動態
 primary narrative | 主要敘述
 secondary content | 次要內容
 
+## 技巧
+英文詞彙 | 中文翻譯
+-------- | -------
+access mode | 存取模式
+sufficient access mode | 充要存取模式
+chunked content | 分塊內容
+
+
 ## 共同詞彙
 
 英文詞彙 | 中文翻譯
