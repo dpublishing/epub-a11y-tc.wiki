@@ -24,7 +24,8 @@ secondary content | 次要內容
 -------- | -------
 access mode | 存取模式
 sufficient access mode | 充要存取模式
-chunked content | 分塊內容
+chunked content | 整塊內容
+landmark | 分塊
 
 
 ## 共同詞彙
