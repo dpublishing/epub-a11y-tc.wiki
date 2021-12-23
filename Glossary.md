@@ -75,6 +75,7 @@ metadata | 詮釋資料
 page list | 頁面列表
 Vocabulary Association | 用語關聯
 path component | 路徑部件
+landmark | 地標
 
 ## WCAG Spec
 
